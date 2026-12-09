@@ -20,6 +20,10 @@ jobs:
   validate:
     name: Validate public documentation
     runs-on: ubuntu-24.04
+    env:
+      # Use the runner-installed Chrome covered by Ubuntu AppArmor.
+      # Preserve browser sandboxing for Mermaid and portal tests.
+      PUPPETEER_EXECUTABLE_PATH: /opt/google/chrome/chrome
     timeout-minutes: 20
 
     steps:
@@ -46,6 +50,14 @@ jobs:
 
       - name: Validate Markdown
         run: npm run validate:markdown
+
+      - name: Verify runner Chrome executable
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -x "$PUPPETEER_EXECUTABLE_PATH"
+          "$PUPPETEER_EXECUTABLE_PATH" --version
+          echo "[PASS] Runner Chrome executable available."
 
       - name: Build portal and render Mermaid diagrams
         run: npm run build:portal
