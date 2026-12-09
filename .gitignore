@@ -1,0 +1,6 @@
+# Studio M&D - Local validation dependencies
+/node_modules/
+
+# BEGIN STUDIO_MD_PORTAL_OUTPUT
+/dist/
+# END STUDIO_MD_PORTAL_OUTPUT

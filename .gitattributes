@@ -1,0 +1,39 @@
+
+
+# BEGIN STUDIO_MD_DOCUMENTATION_ATTRIBUTES
+
+* text=auto
+
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.svg  text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
+*.sh   text eol=lf
+*.ps1  text eol=lf
+
+/LICENSE       text eol=lf
+/.gitattributes text eol=lf
+
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.woff binary
+*.woff2 binary
+
+# Preserve the original bytes of official brand SVGs.
+/docs/branding/studio-md/*.svg -text
+
+# END STUDIO_MD_DOCUMENTATION_ATTRIBUTES
+
+# BEGIN STUDIO_MD_PORTAL_ATTRIBUTES
+/.gitignore text eol=lf
+*.mjs text eol=lf
+# END STUDIO_MD_PORTAL_ATTRIBUTES

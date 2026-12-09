@@ -1,0 +1,72 @@
+name: Documentation Integrity
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: documentation-integrity-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate public documentation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout documentation
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Configure Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+
+      - name: Validate publication structure
+        run: npm run validate:structure
+
+      - name: Inspect publication and Git history
+        run: npm run validate:secrets
+
+      - name: Install locked validation dependencies
+        run: npm ci --engine-strict --strict-allow-scripts --no-audit --no-fund
+
+      - name: Validate Markdown
+        run: npm run validate:markdown
+
+      - name: Build portal and render Mermaid diagrams
+        run: npm run build:portal
+
+      - name: Validate portal navigation and search
+        run: npm run validate:portal
+
+      - name: Git whitespace validation
+        run: git diff --check HEAD
+
+      - name: Documentation summary
+        shell: bash
+        run: |
+          {
+            echo "## Studio M&D - Documentation Integrity"
+            echo ""
+            echo "- Publication inventory: passed"
+            echo "- Brand asset integrity: passed"
+            echo "- Local references: passed"
+            echo "- Language navigation: passed"
+            echo "- Markdown validation: passed"
+            echo "- Mermaid rendering and static portal build: passed"
+            echo "- Secret scanning: passed"
+          } >> "$GITHUB_STEP_SUMMARY"

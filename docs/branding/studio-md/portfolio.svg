@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="113"
+     height="36"
+     viewBox="0 0 113 36"
+     role="img"
+     aria-label="Portfolio">
+
+  <title>Portfolio</title>
+
+  <rect x=".75" y=".75"
+        width="111.5"
+        height="34.5"
+        rx="7"
+        fill="#10141F"
+        stroke="#65DCE6"
+        stroke-opacity=".65"
+        stroke-width="1.5"/>
+
+  <rect x="1" y="9"
+        width="2"
+        height="18"
+        rx="1"
+        fill="#65DCE6"/>
+
+  <g transform="translate(10 8) scale(.83)"
+     color="#65DCE6"
+     fill="none"
+     stroke="#65DCE6"
+     stroke-width="1.6"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <ellipse cx="12" cy="12" rx="4" ry="9"/>
+
+  </g>
+
+  <text x="38"
+        y="22.5"
+        fill="#65DCE6"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600">Portfolio</text>
+
+</svg>

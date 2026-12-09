@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800"
+     height="4"
+     viewBox="0 0 800 4"
+     preserveAspectRatio="none">
+
+  <defs>
+    <linearGradient id="studio-accent">
+      <stop offset="0%"
+            stop-color="#65DCE6"
+            stop-opacity="0"/>
+
+      <stop offset="18%"
+            stop-color="#65DCE6"/>
+
+      <stop offset="78%"
+            stop-color="#B5A0F5"/>
+
+      <stop offset="100%"
+            stop-color="#B5A0F5"
+            stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="1"
+        width="800" height="2"
+        rx="1"
+        fill="url(#studio-accent)"/>
+
+</svg>

@@ -1,12 +1,13 @@
-<!-- STUDIO_MD_INSTITUTIONAL_REPOSITORY_V1 -->
+<!-- STUDIO_MD_PUBLIC_DOCUMENTATION_V1_7 -->
+<!-- STUDIO_MD_PUBLIC_SCOPE_V1_3_HF_1 -->
 
 <!--
   Creative Studio M&D
-  Institutional software engineering platform
+  Official Public Documentation
 
-  Brand assets sourced from:
-  Henri-Di/Henri-Di
-  Commit: 28398b3542f98aa65472271e6f911608b7947ef4
+  Classification: Public
+  Maintenance: Owner maintained
+  Publication: Explicitly reviewed materials
 -->
 
 <div align="center">
@@ -17,14 +18,14 @@
 
   <h1>Creative Studio M&D</h1>
 
-  <h3>Institutional Platform &amp; Interactive Engineering Experience</h3>
+  <h3>Official Documentation &amp; Engineering Knowledge Base</h3>
 
   <p>
-    Software Architecture &middot; Engineering &middot; Product &middot; Technology
+    Software Architecture &middot; Engineering &middot; Products &middot; Governance
   </p>
 
   <p>
-    <a href="https://matheusdiamantino.com/"><img src="./docs/branding/studio-md/portfolio.svg" alt="Live platform" /></a>
+    <a href="https://matheusdiamantino.com/"><img src="./docs/branding/studio-md/portfolio.svg" alt="Institutional platform" /></a>
     &nbsp;
     <a href="https://www.linkedin.com/in/matheus-diamantino-952b3121a/"><img src="./docs/branding/studio-md/linkedin.svg" alt="LinkedIn" /></a>
     &nbsp;
@@ -32,34 +33,76 @@
   </p>
 
   <p>
-    <a href="./LICENSE"><img src="./docs/branding/studio-md/proprietary.svg" alt="Proprietary materials" /></a>
+    <img src="./docs/branding/studio-md/proprietary.svg" alt="Proprietary materials" />
     &nbsp;
-    <a href="./CONTRIBUTING.md"><img src="./docs/branding/studio-md/owner-maintained.svg" alt="Owner maintained" /></a>
+    <img src="./docs/branding/studio-md/owner-maintained.svg" alt="Owner maintained" />
   </p>
 
   <img src="./docs/branding/studio-md/accent-divider.svg" width="100%" alt="" />
 
 </div>
 
+<!-- STUDIO_MD_LANGUAGE_NAVIGATION_V1 -->
+
+<div align="center">
+
+  <strong>English</strong> |
+  <a href="./README.pt-BR.md">Português</a> |
+  <a href="./README.es.md">Español</a>
+
+  <p>
+    <sub>English is the canonical documentation language.</sub>
+  </p>
+
+</div>
+
+<!-- END STUDIO_MD_LANGUAGE_NAVIGATION_V1 -->
+
 ## Institutional overview
 
-**Creative Studio M&D** is an independent institutional platform
-developed by **Matheus Diamantino**, combining software engineering,
-architectural reasoning, professional identity and interactive
-digital experiences.
+**Creative Studio M&D** is an independent software engineering
+studio founded by **Matheus Diamantino**, focused on software
+architecture, digital products, technical evolution and
+sustainable engineering practices.
 
-The project represents a structured approach to technology,
-with emphasis on maintainability, performance, accessibility,
-visual consistency and continuous evolution.
+The studio combines architectural reasoning, technical quality,
+product thinking and visual identity to create maintainable
+and purposeful digital solutions.
 
-> Architecture with purpose. Engineering with consistency.
+This repository serves as the official public documentation
+and engineering knowledge base of Studio M&D.
+
+> Architecture with purpose.
+> Engineering with consistency.
 > Technology built to evolve.
 
-## Platform capabilities
+## Documentation purpose
 
-| Domain | Implementation |
+This repository provides a centralized foundation for:
+
+- Institutional and product documentation.
+- High-level software architecture.
+- Engineering principles and technical standards.
+- Product capabilities and evolution.
+- Public security and governance practices.
+- Quality, reliability and observability principles.
+- Technical decision summaries approved for publication.
+
+Public documentation is maintained independently from
+application source code and internal engineering materials.
+
+## Product ecosystem
+
+### Creative Studio M&D
+
+**Institutional Platform & Interactive Engineering Experience**
+
+The institutional platform represents the studio's professional
+identity, technical capabilities and digital product ecosystem.
+
+| Domain | Engineering scope |
 | :--- | :--- |
-| Institutional experience | Professional positioning and selected projects |
+| Institutional experience | Professional positioning and product presentation |
 | Frontend architecture | Modular and strongly typed components |
 | Internationalization | Portuguese, English and Spanish |
 | Technical SEO | Localized metadata and structured data |
@@ -68,100 +111,143 @@ visual consistency and continuous evolution.
 | Rendering performance | Adaptive graphical quality |
 | Accessibility | Semantic interfaces and motion preferences |
 
-## Technology ecosystem
+**Official platform:**
+[matheusdiamantino.com](https://matheusdiamantino.com/)
 
-| Layer | Technologies |
+<!-- STUDIO_MD_CREATIVE_STUDIO_NAVIGATION_V1 -->
+
+**Product documentation**
+
+| Document | Description |
 | :--- | :--- |
-| Application | TypeScript, React |
-| Build tooling | Node.js, Vite, npm |
-| Graphics | Three.js, WebGL, GLSL |
-| Visual architecture | CSS, SVG, design tokens |
-| Infrastructure | NGINX, deployment configuration |
-| Version control | Git, GitHub |
+| [Product Overview](./docs/products/creative-studio/overview.md) | Institutional platform and product capabilities |
+| [Software Architecture](./docs/products/creative-studio/architecture.md) | System design and architectural responsibilities |
+| [Visual System](./docs/products/creative-studio/visual-system.md) | Digital identity and accessibility principles |
+| [Dex Experience](./docs/products/creative-studio/dex-experience.md) | Interactive graphics and visual engineering |
+| [Quality and Delivery](./docs/products/creative-studio/quality-and-delivery.md) | Engineering validation and controlled evolution |
 
-## Engineering architecture
-
-The application separates institutional presentation,
-internationalization, graphical rendering and infrastructure
-responsibilities.
-
-<pre>
-Institutional Application
-        |
-        +-- Presentation and UI
-        +-- Internationalization and SEO
-        +-- Visual Design System
-        +-- Interactive Dex Experience
-        |       +-- Motion Graph
-        |       +-- Rendering Runtime
-        |       +-- Character Shaders
-        |       +-- Environment and Lighting
-        |
-        +-- Build and Deployment
-</pre>
-
-### Engineering principles
-
-- Clear separation of responsibilities.
-- Type-safe application contracts.
-- Incremental and controlled source evolution.
-- Resource-conscious graphical rendering.
-- Accessibility and progressive enhancement.
-- Maintainable deployment configuration.
-
-## Repository organization
-
-<pre>
-Creative-Studio-MD/
-|-- frontend/
-|   |-- src/
-|   |   |-- assets/
-|   |   |-- components/
-|   |   |-- i18n/
-|   |   |-- styles/
-|   |   +-- pages/
-|   +-- build/
-|-- docs/
-|   +-- branding/
-|-- README.md
-|-- LICENSE
-+-- CONTRIBUTING.md
-</pre>
-
-## Development and validation
-
-Local development must comply with the applicable license terms.
-
-Install dependencies:
-
-<pre>npm --prefix frontend ci</pre>
-
-Development environment:
-
-<pre>npm --prefix frontend run dev</pre>
-
-Static analysis:
-
-<pre>npm --prefix frontend run lint</pre>
-
-Production compilation:
-
-<pre>npm --prefix frontend run build</pre>
+<!-- END STUDIO_MD_CREATIVE_STUDIO_NAVIGATION_V1 -->
 
 <div align="center">
   <img src="./docs/branding/studio-md/accent-divider.svg" width="100%" alt="" />
 </div>
 
-## Dex — Interactive engineering experience
+## Engineering principles
+
+| Principle | Commitment |
+| :--- | :--- |
+| Architecture | Clear boundaries and controlled complexity |
+| Maintainability | Sustainable and understandable implementations |
+| Security | Explicit trust boundaries and defense in depth |
+| Reliability | Predictable behavior and failure management |
+| Quality | Automated validation and controlled evolution |
+| Observability | Visibility into application and system behavior |
+| Performance | Resource-conscious engineering decisions |
+| Accessibility | Inclusive and progressively enhanced experiences |
+| Governance | Traceable decisions and accountable publication |
+
+These principles describe the studio's engineering direction.
+Their application depends on the requirements and maturity
+of each individual product.
+
+<!-- STUDIO_MD_ENGINEERING_NAVIGATION_V1 -->
+
+## Engineering standards
+
+The Studio M&D engineering knowledge base establishes
+public principles for responsible software architecture,
+technical quality and sustainable product evolution.
+
+| Document | Scope |
+| :--- | :--- |
+| [Engineering Standards](./docs/engineering/overview.md) | Engineering philosophy and foundations |
+| [Software Architecture](./docs/engineering/architecture.md) | Architectural principles and system design |
+| [Quality Engineering](./docs/engineering/quality.md) | Testing, performance and maintainability |
+| [Security Engineering](./docs/engineering/security.md) | Security principles and risk management |
+| [Observability Engineering](./docs/engineering/observability.md) | Telemetry, reliability and operational visibility |
+| [Technical Governance](./docs/engineering/technical-governance.md) | Architecture decisions and controlled evolution |
+
+These documents describe engineering standards,
+not product-specific implementation guarantees.
+
+<!-- END STUDIO_MD_ENGINEERING_NAVIGATION_V1 -->
+
+## Technology ecosystem
+
+| Domain | Technologies |
+| :--- | :--- |
+| Application Engineering | TypeScript, Node.js |
+| Backend Engineering | NestJS |
+| Frontend Engineering | React, Vite |
+| Data Architecture | PostgreSQL, Prisma |
+| Interactive Graphics | Three.js, WebGL, GLSL |
+| Visual Architecture | CSS, SVG, design tokens |
+| Infrastructure | Docker, Linux, NGINX |
+| Observability | OpenTelemetry |
+| Version Control | Git, GitHub |
+| Continuous Integration | GitHub Actions |
+
+The technology ecosystem reflects the studio's engineering
+stack and product development direction.
+
+Not every technology is required or implemented in every product.
+
+## Architecture and documentation boundaries
+
+<pre>
+Studio M&amp;D
+    |
+    +-- Institutional Platform
+    |
+    +-- Future Digital Products
+    |
+    +-- Public Documentation
+            |
+            +-- Institutional Knowledge
+            +-- Product Documentation
+            +-- Architecture
+            +-- Engineering Principles
+            +-- Quality and Reliability
+            +-- Security and Governance
+</pre>
+
+Public documentation communicates engineering intent,
+product capabilities and approved architectural knowledge
+without exposing restricted implementation details.
+
+## Documentation roadmap
+
+| Domain | Scope |
+| :--- | :--- |
+| Institutional | Studio identity and engineering direction |
+| Creative Studio | Institutional platform documentation |
+| Architecture | High-level architectural decisions |
+| Quality | Testing and engineering validation principles |
+| Security | Public security and governance principles |
+| Observability | Reliability and operational visibility |
+| Internationalization | Portuguese, English and Spanish |
+
+The roadmap represents planned documentation coverage,
+not a declaration that every document is already available.
+
+<div align="center">
+  <img src="./docs/branding/studio-md/accent-divider.svg" width="100%" alt="" />
+</div>
+
+## Dex — Studio M&D identity
 
 <div align="center">
   <img src="./docs/branding/studio-md/dex-2.0.png" width="210" alt="Dex - Studio M&D mascot" />
 </div>
 
 Dex is the mascot associated with the Studio M&D identity,
-connecting visual storytelling and interactive technology.
+connecting creativity, technical exploration and engineering.
 
-Its application implementation includes:
+Within the institutional platform, Dex represents the
+intersection of visual storytelling, interactive graphics
+and software engineering.
+
+Its interactive experience includes:
 
 - Character motion and behavioral coordination.
 - Shader-based visual refinement.
@@ -171,28 +257,58 @@ Its application implementation includes:
 - Deterministic rendering initialization.
 - Progressive enhancement and motion accessibility.
 
-The transparent artwork displayed in this README is maintained
-separately from the application's rendering assets.
+## Security and publication governance
 
-## Governance and intellectual property
+This repository follows a controlled public documentation model.
 
-<a href="./LICENSE"><img src="./docs/branding/studio-md/proprietary.svg" alt="Proprietary materials" /></a>
+Publication is limited to materials approved for public access.
 
-The project follows an owner-maintained development model.
+Restricted materials include:
 
-Original proprietary materials are protected under the terms
-described in [LICENSE](./LICENSE).
+- Credentials, tokens and authentication secrets.
+- Customer information and confidential records.
+- Internal infrastructure configurations.
+- Sensitive implementation details.
+- Proprietary source code not authorized for publication.
+- Internal security assessments.
+- Non-public operational and business information.
 
-Previous licensing permissions and third-party rights remain
-unaffected. Public repository availability does not establish
-a general license for new proprietary materials.
+Documentation updates must preserve the separation between
+public knowledge and restricted engineering materials.
 
-External contributions are not accepted without explicit
-authorization.
+## Intellectual property
 
-- [License and intellectual property](./LICENSE)
-- [Contribution policy](./CONTRIBUTING.md)
-- [Historical license notice](./docs/legal/LICENSE.previous.txt)
+<div>
+  <img src="./docs/branding/studio-md/proprietary.svg" alt="Proprietary materials" />
+</div>
+
+Original Studio M&D materials remain proprietary unless
+explicitly licensed otherwise.
+
+Public availability does not establish a general license
+for reproduction, redistribution or commercial exploitation.
+
+Applicable third-party licenses, existing permissions and
+statutory rights remain unaffected.
+
+External contributions require prior authorization.
+
+<!-- STUDIO_MD_GOVERNANCE_NAVIGATION_V1 -->
+
+### Governance documents
+
+| Policy | Description |
+| :--- | :--- |
+| [Proprietary Materials Notice](./LICENSE) | Intellectual property and publication rights |
+| [Contribution Policy](./CONTRIBUTING.md) | Owner-controlled contribution governance |
+| [Security Policy](./SECURITY.md) | Responsible security disclosure |
+| [Publication Policy](./docs/governance/publication-policy.md) | Public documentation boundaries |
+| [Brand Asset Governance](./docs/governance/brand-assets.md) | Institutional asset integrity and ownership |
+
+Public repository access remains subject to applicable
+GitHub permissions, third-party licenses and statutory rights.
+
+<!-- END STUDIO_MD_GOVERNANCE_NAVIGATION_V1 -->
 
 <div align="center">
 

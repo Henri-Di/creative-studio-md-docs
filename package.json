@@ -1,0 +1,28 @@
+{
+  "name": "creative-studio-md-docs",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "description": "Studio M&D public documentation validation",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "validate:structure": "node scripts/validate-docs.mjs",
+    "validate:markdown": "markdownlint --config .markdownlint.json \"README*.md\" CONTRIBUTING.md SECURITY.md \"docs/**/*.md\"",
+    "validate:mermaid": "node scripts/validate-docs.mjs --mermaid",
+    "validate:secrets": "node scripts/validate-docs.mjs --secrets",
+    "validate": "npm run validate:structure && npm run validate:markdown && npm run validate:mermaid && npm run validate:secrets",
+    "build:portal": "npm run validate:structure && node scripts/build-portal.mjs",
+    "preview:portal": "node scripts/preview-portal.mjs",
+    "validate:portal": "node scripts/test-portal.mjs"
+  },
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0",
+    "markdownlint-cli": "0.49.0",
+    "markdown-it": "15.0.3",
+    "sanitize-html": "2.18.2"
+  },
+  "allowScripts": {
+    "puppeteer@25.19.0": true
+  }
+}
